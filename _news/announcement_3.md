@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Paper "Improving Asset Allocation in a Fast Moving Consumer Goods B2B Company: An Interpretable Machine Learning Framework for Commercial Cooler Assignment Based on Multi-Tier Growth Targets" presented at 2nd IEEE AIxB International Conference on Artiificial Intelligence x Business 2025, Laguna Hills California
+Paper "Improving Asset Allocation in a Fast Moving Consumer Goods B2B Company: An Interpretable Machine Learning Framework for Commercial Cooler Assignment Based on Multi-Tier Growth Targets" presented at 2nd IEEE AIxB International Conference on Artificial Intelligence x Business 2025, Laguna Hills California

@@ -1,0 +1,12 @@
+{% assign repo_name = include.repo.repo | split: '/' | last | replace: '-', ' ' | replace: '_', ' ' %}
+<div class="col mb-4">
+  <div class="card h-100 hoverable">
+    <div class="card-body">
+      <h2 class="card-title h5">
+        <a href="https://github.com/{{ include.repo.repo }}">{{ repo_name }}</a>
+      </h2>
+      <p class="card-text">{{ include.repo.description }}</p>
+      <p class="card-text"><small>{{ include.repo.language }}</small></p>
+    </div>
+  </div>
+</div>

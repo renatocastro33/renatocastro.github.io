@@ -15,10 +15,15 @@
       institution: National University of Engineering, Lima, Peru
       year: 2020
       description:
-        - GPA 4.0
+        - GPA 3.5/4.0
         - Dean's List in my faculty
         - Excellence Scholarship through the peruvian government for my undergraduate studies
         - 146th Anniversary University Recognition for Winning International Competitions in Data
+    - title: MIT MicroMasters in Statistics and Data Science
+      institution: MITx
+      year: 2021-2023
+      description:
+        - Probability, Statistics, Machine Learning with Python, and Data Analysis
 
 - title: Research and Teaching Experience
   type: time_table
@@ -50,14 +55,15 @@
 - title: Industry Experience
   type: time_table
   contents:
-    - title: Regional Advanced Analytics Manager
+    - title: Data Science & Analytics Manager
       institution: Castillo Hermanos, Guatemala GT
       year: 2024-now
       description:
-        - Leading the data engineering, machine learning and AI projects in the business unit of brewing and beverages in Cerveceria Centroamericana.
-        - Developed Recommendation Systems, Gradient Boosting Models, Forecasting Models to improve the main KPIs of the business operations and sales.
-        - Achieving almost ~$22MM in contribution margin of period 2024-2025
-        - Applying digital agent Gemini and Copilot in the business operation
+        - Leading the advanced analytics, MLOps and AI strategy for consumer goods operations in Central America and the USA, managing a team of seven data scientists and data engineers.
+        - Designed a revenue growth management ecosystem (promotion planning portal, pricing control tower and AI-powered price simulator). The pricing engine delivered more than US$14M in business value.
+        - Led the commercial cooler allocation project (1,300 units), achieving 7.5% year-over-year volume growth and a 5.0% causal uplift vs. the control group.
+        - Drove the move from spreadsheets to Databricks and Microsoft Fabric, reaching 1,000 active users. Now deploying AI agents for Finance, Supply Chain and Marketing.
+        - Developed a computer vision system that identifies products at the point of sale to track trade marketing execution.
         - I am always looking for great talent. So we are hiring! Just email your CV to me rcastroc@pucp.edu.pe
     - title: Regional Advanced Analytics Leader
       institution: Millicom International (TIGO), Panama City PA
@@ -81,6 +87,14 @@
 - title: Open Source Projects
   type: time_table
   contents:
+    - title: <a href="https://github.com/lefttosolve2/open-math-agents">Open Math Agents</a>
+      year: 2026
+      description:
+        - Worked with AI agents to disprove open conjectures on the OEIS sequences A337036 and A236022, with proofs verified in Lean and merged into the project.
+    - title: <a href="https://github.com/renatocastro33/Summer_Camp_IA_PUCP_Small_Language_Model">Small Language Models Workshop, IA-PUCP Summer Camp</a>
+      year: 2026
+      description:
+        - Workshop material on building and deploying a small language model, based on nanochat.
     - title: <a href="https://github.com/renatocastro33/cv_social_distancing_on_jetson_nano">Computer Vision for Social Distancing on Nvidia Jetson Nano</a>
       year: 2020
       description: This repository contains a computer vision system for real-time social distancing monitoring using YOLOv3 object detection and Bird's Eye View (BEV) transformation. The system detects people, evaluates if they respect a predefined minimum distance, and provides visual feedback with bounding boxes and a BEV plot.
@@ -91,6 +105,12 @@
 - title: Honors and Awards
   type: time_table
   contents:
+    - year: 2026
+      items:
+        - Recognition for Outstanding Professional Career, UNI 150th Anniversary
+    - year: 2025
+      items:
+        - Academic visit to the MIT Institute for Data, Systems, and Society (IDSS), <a href="https://idss.mit.edu/news/building-networks-of-data-science-talent/">invited among MIT MicroMasters students</a>
     - year: 2023
       items:
         - Community Competition Host Kaggle Award
@@ -99,18 +119,29 @@
         - 1st Place Kaggle DATATHON ENTEL 2022 - Challenge 2
     - year: 2021
       items:
-        - 2nd Place Laboratoria Hackhathon
         - 1st Place BNP Paribas LATAM Data Science Challenge 2021
-        - 1st Place Bancolombia Datathon 2020
+        - 2nd Place Laboratoria Hackathon
+        - Recognition by the Peruvian Ministry of Education (MINEDU) for Data Science contributions
     - year: 2020
       items:
-        - 2nd Ab Inbev LATAM Brewing DataCup 2020
-        - 1st Place Data Science Challenge LATAM BNP Paribas 2021
         - 1st Place Bancolombia Datathon 2020
+        - 2nd Place AB InBev LATAM Brewing Data Cup 2020
     - year: 2019
       items:
         - 1st Place Data Talent Movistar 2019
         - 1st Place Pichincha Bank Datathon 2019
+
+- title: Programs and Specializations
+  type: time_table
+  contents:
+    - year: 2025
+      items:
+        - Oxford Machine Learning Summer School
+        - Harvard Aspire Leaders Program
+        - Google and Kaggle 5-Day Gen AI Intensive
+    - year: 2022
+      items:
+        - Deep Learning Autumn School DeepLearn, Luleå, Sweden
 
 - title: Academic Interests
   type: nested_list
@@ -124,6 +155,7 @@
       items:
         - Reasoning Models
         - Small Language Models
+        - AI Agents
 
 - title: Other Interests
   type: list

@@ -1,11 +1,22 @@
-github_users:
-  - renatocastro33
-
-repo_description_lines_max: 4
-
 github_repos:
-  - renatocastro33/Transfer-Learning-Face-Anti-Spoofing-Attack-Model
-  - renatocastro33/Car-Monitoring-System-in-Apartment-Garages-by-Small-Autonomous-Car-using-Deep-Learning
-  - renatocastro33/People-Detection-and-Counting-In-Out-Line
-  - renatocastro33/Anomaly-Spatial-Transform-Network
-  - renatocastro33/cv_social_distancing_on_jetson_nano
+  - repo: renatocastro33/People-Detection-and-Counting-In-Out-Line
+    language: Python
+    description: People detection and counting with YOLOv3 and Deep SORT. Counts the people who cross a line marking the entrance of a place, in both directions.
+  - repo: renatocastro33/Transfer-Learning-Face-Anti-Spoofing-Attack-Model
+    language: Jupyter Notebook, Mathematica
+    description: Face anti-spoofing with transfer learning on VGG16, ResNet50 and FaceNet, plus real-time landmark detection. Code for the LatinX in AI paper at ICML 2019.
+  - repo: renatocastro33/Anomaly-Spatial-Transform-Network
+    language: Jupyter Notebook
+    description: Anomaly detection with spatial transform networks for industrial quality control. Code for the LatinX in AI paper at NeurIPS 2023.
+  - repo: renatocastro33/Summer_Camp_IA_PUCP_Small_Language_Model
+    language: Jupyter Notebook
+    description: IA-PUCP workshop on small language models, based on nanochat.
+  - repo: renatocastro33/Gemini_Toefl_English_Teacher
+    language: Jupyter Notebook
+    description: TOEFL practice tool powered by Gemini. Creates questions from PDFs, videos, audio and images, and gives feedback on speaking.
+  - repo: renatocastro33/cv_social_distancing_on_jetson_nano
+    language: Python
+    description: Real-time social distancing monitoring on a Jetson Nano, using YOLOv3 and a bird's eye view transformation.
+  - repo: renatocastro33/Car-Monitoring-System-in-Apartment-Garages-by-Small-Autonomous-Car-using-Deep-Learning
+    language: Python
+    description: Small autonomous car that monitors apartment garages with deep learning. Code, photos and videos for the 2018 paper.
